@@ -2,97 +2,73 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Datenschutzerklärung OtoVeya</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Datenschutzerklärung – OtoVeya</title>
+<meta name="description" content="Datenschutzerklärung für die App OtoVeya und die Website otoveya.com.">
+<link rel="canonical" href="https://otoveya.com/datenschutz.html">
 <meta name="robots" content="index,follow">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="icon" href="https://otoveya.com/favicon.ico" sizes="32x32">
+<link rel="icon" href="https://otoveya.com/img/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="https://otoveya.com/img/icon-180.png">
+
 <style>
-:root{
-  --navy:#10314F; --ink:#0E1A2B; --muted:#5A6472; --dim:#3C4756;
-  --sand:#F7F4EF; --paper:#FFFDFA; --hairline:#E4DFD6;
-  --aqua:#0E8C7E; --aqua-text:#0B7568; --aqua-soft:#D6F0EC;
-  --mark:#FFE58A;
-}
+:root{--navy:#10314F;--aqua:#0E8C7E;--aquaSoft:#D9F0EC;--bg:#FBFAF6;--paper:#FFFFFF;--ink:#0E1A2B;--ink2:#3D4B58;--mute:#55616E;--line:#D9DED8;
+  --font:"Manrope","Inter","SF Pro Text","Segoe UI",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0B1522;--paper:#101C2C;--ink:#F2F6FB;--ink2:#B8C3D2;--mute:#8592A6;--line:#22304A;--aquaSoft:#12332F}}
+:root[data-theme="dark"]{--bg:#0B1522;--paper:#101C2C;--ink:#F2F6FB;--ink2:#B8C3D2;--mute:#8592A6;--line:#22304A;--aquaSoft:#12332F}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0; background:var(--sand); color:var(--ink);
-  font-family:"IBM Plex Sans","Segoe UI","Noto Sans",system-ui,sans-serif;
-  font-size:17px; line-height:1.6}
-header{background:var(--navy); color:#F2F6FB; padding:40px 20px 34px}
-header .wrap,main .wrap,footer .wrap{max-width:42em; margin:0 auto}
-.eyebrow{font-family:"IBM Plex Mono",ui-monospace,monospace; font-size:12px;
-  letter-spacing:.16em; text-transform:uppercase; color:#8FD3C9; margin:0 0 10px}
-header h1{font-family:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
-  font-weight:800; font-size:clamp(30px,6vw,44px); line-height:1.05; margin:0 0 10px;
-  letter-spacing:-.01em; text-wrap:balance}
-header p{margin:0; color:#C9D6E4; font-size:15px}
-main{padding:28px 20px 60px}
-article{background:var(--paper); border:1px solid var(--hairline);
-  border-radius:18px; padding:28px 24px 34px}
-h2{font-family:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
-  font-weight:700; font-size:24px; line-height:1.15; margin:36px 0 10px; text-wrap:balance}
-h2:first-child{margin-top:0}
-h3{font-family:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
-  font-weight:700; font-size:18px; margin:26px 0 8px}
-p{margin:0 0 14px; color:var(--dim)}
-p.stand{color:var(--muted); font-size:14px; margin-bottom:20px}
-strong{color:var(--ink)}
-ol,ul{padding-left:1.3em; margin:0 0 14px; color:var(--dim)}
-li{margin:0 0 8px}
-pre{background:var(--sand); border:1px solid var(--hairline); border-radius:12px;
-  padding:14px 16px; font-family:"IBM Plex Mono",ui-monospace,monospace;
-  font-size:15px; line-height:1.5; overflow-x:auto; margin:0 0 16px; color:var(--ink)}
-.tbl{overflow-x:auto; margin:0 0 18px}
-table{border-collapse:collapse; width:100%; font-size:15px}
-th,td{text-align:left; vertical-align:top; padding:10px 12px; border-top:1px solid var(--hairline)}
-th{font-family:"IBM Plex Mono",ui-monospace,monospace; font-size:12px; letter-spacing:.08em;
-  text-transform:uppercase; color:var(--aqua-text); border-top:0}
-td:first-child{font-weight:600; color:var(--ink)}
-/* Schmale Bildschirme: jede Zeile als Karte, Spaltenname davor. */
-@media (max-width: 560px){
-  table,tbody,tr,td{display:block; width:100%}
-  thead{display:none}
-  tr{border-top:1px solid var(--hairline); padding:10px 0}
-  td{border:0; padding:4px 0}
-  td::before{content:attr(data-th); display:block;
-    font-family:"IBM Plex Mono",ui-monospace,monospace; font-size:11px;
-    letter-spacing:.08em; text-transform:uppercase; color:var(--aqua-text)}
-}
-mark{background:var(--mark); color:var(--ink); padding:0 .2em; border-radius:4px}
-footer{padding:0 20px 40px; color:var(--muted); font-size:14px}
-footer a{color:var(--aqua-text)}
-@media (prefers-color-scheme: dark){
-  :root{--sand:#0B1522; --paper:#141C2B; --hairline:#26324A; --ink:#F2F6FB;
-    --dim:#D2DAE6; --muted:#9AA7B8; --aqua-text:#8FD3C9; --mark:#6B5A12}
-  pre{color:#F2F6FB}
-}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--font);-webkit-font-smoothing:antialiased}
+a{color:var(--aqua)} a:focus-visible{outline:3px solid var(--aqua);outline-offset:3px;border-radius:6px}
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);color:var(--ink);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;height:52px;gap:18px;max-width:1180px;margin:0 auto;padding:0 28px}
+.nav .brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:700;letter-spacing:-.01em}
+.nav .brand img{width:24px;height:24px;border-radius:6px}
+.nav a.back{margin-left:auto;color:var(--ink);opacity:.7;text-decoration:none;font-size:14px} .nav a.back:hover{opacity:1}
+header.page{padding:44px 0 26px} header.page .wrap,main .wrap,footer .wrap{max-width:42em;margin:0 auto;padding:0 24px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--aqua);margin:0 0 10px}
+h1{font-size:clamp(36px,6vw,56px);line-height:1;margin:0 0 10px;letter-spacing:-.045em;font-weight:800;text-wrap:balance}
+p.stand{color:var(--mute);font-size:14px;margin:0}
+main{padding:0 0 60px}
+article{background:var(--paper);border:0;border-radius:28px;padding:28px 26px 34px}
+h2{font-size:23px;line-height:1.15;margin:34px 0 10px;text-wrap:balance} h2:first-child{margin-top:0}
+h3{font-size:18px;margin:24px 0 8px}
+p{margin:0 0 14px;color:var(--ink2)} strong{color:var(--ink)}
+ol,ul{padding-left:1.3em;margin:0 0 14px;color:var(--ink2)} li{margin:0 0 8px}
+pre{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font:15px/1.5 var(--mono);overflow-x:auto;margin:0 0 16px;color:var(--ink);white-space:pre-wrap}
+.tbl{overflow-x:auto;margin:0 0 18px} table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-top:1px solid var(--line)}
+th{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--aqua);border-top:0}
+td:first-child{font-weight:600;color:var(--ink)}
+@media (max-width:560px){table,tbody,tr,td{display:block;width:100%} thead{display:none} tr{border-top:1px solid var(--line);padding:10px 0} td{border:0;padding:4px 0}
+  td::before{content:attr(data-th);display:block;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--aqua)}}
+.todo{background:#FFF4D6;color:#5A3D00;border:1px dashed #E0A93A;padding:2px 6px;border-radius:6px;font-family:var(--mono);font-size:14px}
+footer{padding:36px 0 56px;color:var(--mute);font-size:13px;border-top:1px solid var(--line)} footer a{color:inherit}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-<p class="eyebrow">OtoVeya · Android-App</p>
+<header class="nav"><div class="wrap"><a class="brand" href="https://otoveya.com/index.html"><img src="https://otoveya.com/img/icon-48.png" alt="">OtoVeya</a><a class="back" href="https://otoveya.com/index.html">← Zur Startseite</a></div></header>
+<header class="page"><div class="wrap">
+<p class="eyebrow">Datenschutz</p>
 <h1>Datenschutzerklärung</h1>
-<p>Für die App OtoVeya. Kurz: Ihre Hördaten bleiben auf Ihrem Telefon.</p>
+<p class="stand">Stand: 20. Oktober 2026</p>
 </div></header>
 <main><div class="wrap"><article>
-<p class="stand"><strong>Stand: 15. September 2026</strong></p>
-<p style="background:#D6F0EC;border:1px solid #0E8C7E;border-radius:12px;padding:12px 14px;margin:0 0 20px;color:#0B7568"><strong>Neue Adresse:</strong> Die aktuelle Fassung dieser Erklärung steht unter <a href="https://otoveya.com/datenschutz.html">otoveya.com/datenschutz.html</a>. Diese Seite bleibt für ältere App-Stände erhalten.</p>
 <h2>Kurz gesagt</h2>
-<p>Es gibt kein Konto, keine Anmeldung und keinen Server, auf dem Ihr Tagebuch, Ihr Hörpass oder Ihre Aufnahmen liegen. Alles, was Sie eintragen, bleibt auf Ihrem Telefon — bis Sie selbst entscheiden, etwas weiterzugeben. Die App verbindet sich mit unserem Server nur, um Zusätze <strong>herunterzuladen</strong> (Übungstöne in weiteren Sprachen, die Liste der Hörgeräte-Hersteller) und um einen <strong>Freischalt-Code zu prüfen</strong>. Dabei gehen keine Gesundheitsdaten mit. Der eine Fall, in dem Daten an einen Dritten gehen, ist „Ort merken": Dann fragt die App Google nach dem Namen zu Ihrem Standort — nur wenn Sie es antippen, und nach einer Erklärung.</p>
+<p><em>Diese Erklärung gilt für die App OtoVeya (Abschnitte 1–10) und für die Website otoveya.com (Abschnitt 11).</em></p>
+<p>Es gibt kein Konto, keine Anmeldung und keinen Server, auf dem Ihr Tagebuch, Ihr Hörpass oder Ihre Aufnahmen liegen. Alles, was Sie eintragen, bleibt auf Ihrem Telefon — bis Sie selbst entscheiden, etwas weiterzugeben. Einen eigenen Cloud-Speicher haben wir nicht; auf dem iPhone gehören die App-Daten zu Ihrem iCloud-Backup, wenn Sie es eingeschaltet haben (§2). Die App verbindet sich mit unserem Server nur, um Zusätze <strong>herunterzuladen</strong> (Übungstöne in weiteren Sprachen, die Liste der Hörgeräte-Hersteller) und um einen <strong>Freischalt-Code zu prüfen</strong>. Dabei gehen keine Gesundheitsdaten mit. Zwei Fälle betreffen Dritte: Bei „Ort merken" fragt die App den Kartendienst Ihres Telefons (Google auf Android, Apple auf dem iPhone) nach dem Namen zu Ihrem Standort — nur wenn Sie es antippen (§3.3). Und der QR-Code-Leser nutzt Google ML Kit, das Nutzungs- und Leistungsdaten an Google senden kann, aber keine Bilder (§3.4).</p>
 <h2>1. Verantwortlich</h2>
 <pre>Optik-Hörgeräte Ziem GmbH &amp; Co. KG
 Heinrich-Heine-Allee 29
 40213 Düsseldorf
 E-Mail: info@optikziem.de
 Telefon: 0211 13 19 48</pre>
-<p>Vertreten durch Hartmut Ziem, Mathias Ziem und Stephan Ziem. Handelsregister: Amtsgericht Düsseldorf, HRA 200. Weitere Angaben im Impressum unter www.optikziem.de.</p>
+<p>Vertreten durch die Inhaber und geschäftsführenden Gesellschafter Hartmut Ziem, Mathias Ziem und Stephan Ziem. Handelsregister: Amtsgericht Düsseldorf, HRA 200 · HRB 21 440. USt-IdNr. DE119246280. Weitere Angaben im <a href="https://otoveya.com/impressum.html">Impressum</a>.</p>
 <h2>2. Welche Daten die App verarbeitet</h2>
-<p>Alle folgenden Daten werden <strong>ausschließlich auf Ihrem Gerät</strong> gespeichert, in einer App-eigenen Datenbank, auf die andere Apps keinen Zugriff haben.</p>
+<p>Alle folgenden Daten werden <strong>auf Ihrem Gerät</strong> gespeichert, in einem App-eigenen Speicher, auf den andere Apps keinen Zugriff haben. Auf Android ist die automatische Sicherung für OtoVeya abgeschaltet. Auf dem iPhone sind die App-Daten Teil des iCloud-Backups, wenn Sie es in den iPhone-Einstellungen eingeschaltet haben; dieses Backup liegt bei Apple unter Ihrer Apple-ID, wir haben darauf keinen Zugriff.</p>
 <p><strong>Angaben zu Ihrem Hören</strong><br> Tagebuch-Einträge, Situationen, empfundene Anstrengung, Trainings-Ergebnisse, Ergebnisse der Umgebungs-Prüfung, Tragezeit.</p>
 <p><strong>Angaben zu Ihrer Versorgung</strong><br> Hörgeräte-Modelle, Termine, Audiogramm-Werte, sofern Sie sie eintragen.</p>
-<p><strong>Ton-Aufnahmen</strong><br> Die Live-Hilfe verarbeitet den Ton <strong>im Arbeitsspeicher</strong> und schreibt ihn nicht auf die Festplatte. Aufnahmen, die Sie selbst starten, bleiben auf dem Gerät, bis Sie sie löschen.</p>
-<p>Es entsteht <strong>kein</strong> Nutzungsprofil. Die App zählt nicht, was Sie antippen, und meldet keine Abstürze.</p>
+<p><strong>Ton-Aufnahmen</strong><br> Die Live-Hilfe verarbeitet den Ton <strong>im Arbeitsspeicher</strong> und schreibt ihn nicht auf die Festplatte. Aufnahmen, die Sie selbst starten, bleiben auf dem Gerät, bis Sie sie löschen. Der Hörgeräte-Selbsttest legt die Aufnahmen seines Testsignals (je etwa 6 Sekunden, die letzten 12 Läufe) als Messprotokoll auf dem Gerät ab — damit sich ein Ergebnis später prüfen lässt; geteilt wird es nur, wenn Sie „Messprotokoll teilen" antippen.</p>
+<p>Es entsteht <strong>kein</strong> Nutzungsprofil bei uns. Die App zählt nicht, was Sie antippen, und meldet uns keine Abstürze. Eine Ausnahme ist der QR-Code-Leser von Google (§3.4).</p>
 <h2>3. Was das Gerät verlässt — und wann</h2>
 <p><strong>Gesundheitsdaten: von allein nichts.</strong> Tagebuch, Hörpass, Audiogramm, Aufnahmen und Trainings-Verlauf verlassen das Telefon nur auf den drei Wegen unter 3.1, und jeder beginnt damit, dass <strong>Sie</strong> ihn auslösen.</p>
 <h3>3.1 Was Sie selbst weitergeben</h3>
@@ -100,12 +76,16 @@ Telefon: 0211 13 19 48</pre>
 <p>Sicherungen sind mit Ihrem Passwort verschlüsselt (AES-256-GCM). Ohne das Passwort ist die Datei wertlos — auch für uns.</p>
 <h3>3.2 Verbindungen zu unserem Server</h3>
 <p>Die App verbindet sich in drei Fällen mit einem Server, den wir betreiben. Wie bei jeder Internet-Verbindung sieht der Server dabei die IP-Adresse Ihres Telefons und den Zeitpunkt; wir werten das nicht aus und speichern es nicht über die üblichen Betriebsprotokolle hinaus (höchstens 14 Tage).</p>
-<div class="tbl"><table><thead><tr><th>Wann</th><th>Was die App sendet</th><th>Was sie bekommt</th></tr></thead><tbody><tr><td data-th="Wann">Beim Start, im Hintergrund</td><td data-th="Was die App sendet">nichts außer der Anfrage</td><td data-th="Was sie bekommt">die aktuelle Liste der Hörgeräte-Hersteller (Namen, Markenfarben, Name der Hersteller-App)</td></tr><tr><td data-th="Wann">Wenn Sie ein Sprachpaket laden</td><td data-th="Was die App sendet">die gewählte Sprache</td><td data-th="Was sie bekommt">Übungstöne für das Hörtraining</td></tr><tr><td data-th="Wann">Wenn Sie einen Freischalt-Code eingeben</td><td data-th="Was die App sendet">den Code und eine zufällige Kennung dieser Installation (siehe §5)</td><td data-th="Was sie bekommt">ob der Code gilt und bis wann</td></tr></tbody></table></div>
+<div class="tbl"><table><thead><tr><th>Wann</th><th>Was die App sendet</th><th>Was sie bekommt</th></tr></thead><tbody><tr><td data-th="Wann">Beim Start, im Hintergrund</td><td data-th="Was die App sendet">nichts außer der Anfrage</td><td data-th="Was sie bekommt">die aktuelle Liste der Hörgeräte-Hersteller (Namen, Markenfarben, Name der Hersteller-App)</td></tr><tr><td data-th="Wann">Wenn Sie ein Sprachpaket laden</td><td data-th="Was die App sendet">die gewählte Sprache und die zufällige Kennung dieser Installation (siehe §5), weil Sprachpakete zur Freischaltung gehören</td><td data-th="Was sie bekommt">Übungstöne für das Hörtraining</td></tr><tr><td data-th="Wann">Wenn Sie einen Freischalt-Code eingeben</td><td data-th="Was die App sendet">den Code und eine zufällige Kennung dieser Installation (siehe §5)</td><td data-th="Was sie bekommt">ob der Code gilt und bis wann</td></tr></tbody></table></div>
 <p>Keine dieser Verbindungen enthält Einträge aus Tagebuch, Hörpass oder Aufnahmen. Ohne Internet arbeitet die App mit dem, was sie hat; nur das Einlösen eines Codes und das Laden eines Sprachpakets brauchen eine Verbindung.</p>
-<h3>3.3 Standort → Google („Ort merken")</h3>
-<p>Bei der Umgebungs-Prüfung können Sie den Ort speichern, an dem Sie gemessen haben. Wenn Sie das antippen, erklärt die App es einmal und fragt dann die Standort-Berechtigung ab. Die Koordinaten gehen <strong>an Google</strong> (Geocoding-Dienst des Betriebssystems), um daraus einen Ortsnamen wie „Bäckerei am Markt" zu machen. Gespeichert wird nur der Name; die Koordinaten behält die App nicht. Sie können den Namen auch selbst tippen — dann wird kein Standort abgefragt.</p>
+<h3>3.3 Standort → Kartendienst des Telefons („Ort merken")</h3>
+<p>Bei der Umgebungs-Prüfung können Sie den Ort speichern, an dem Sie gemessen haben. Wenn Sie das antippen, erklärt die App es einmal und fragt dann die Standort-Berechtigung ab. Die Koordinaten gehen an den Geocoding-Dienst des Betriebssystems — <strong>auf Android an Google, auf dem iPhone an Apple</strong> —, um daraus einen Ortsnamen wie „Bäckerei am Markt" zu machen. Gespeichert wird nur der Name; die Koordinaten behält die App nicht. Sie können den Namen auch selbst tippen — dann wird kein Standort abgefragt.</p>
+<h3>3.4 QR-Code-Leser → Google ML Kit</h3>
+<p>Zum Lesen von QR-Codes (beim Einlesen eines Hörpasses) nutzt die App die Bilderkennung „ML Kit" von Google (Google LLC bzw. Google Ireland Ltd.). Das Kamerabild wird <strong>auf dem Telefon</strong> ausgewertet; Bilder und der Inhalt des QR-Codes gehen nicht an Google. ML Kit kann aber Nutzungs- und Leistungsdaten an Google senden, etwa wie oft und wie schnell die Erkennung lief, zusammen mit technischen Angaben zum Gerät und zur App. Darauf haben wir keinen Einfluss; Einzelheiten nennt Google unter developers.google.com/ml-kit/terms. Rechtsgrundlage ist unser berechtigtes Interesse an einem zuverlässigen QR-Leser (Art. 6 Abs. 1 lit. f DSGVO).</p>
+<h3>3.5 Untertitel → Spracherkennung auf dem Telefon</h3>
+<p>Die Untertitel nutzen die Spracherkennung Ihres Telefons und schalten sie ausdrücklich <strong>auf das Gerät</strong>: Der Ton geht weder an Google noch an Apple. Hat Ihr Telefon dafür kein Sprachmodell auf dem Gerät, zeigt die App einen Hinweis und erkennt nichts — sie weicht nicht auf einen Online-Dienst aus. Ein Text der Untertitel wird nur gespeichert, wenn Sie ihn selbst speichern, und bleibt dann auf dem Telefon.</p>
 <h2>4. Berechtigungen und wozu</h2>
-<div class="tbl"><table><thead><tr><th>Berechtigung</th><th>Wofür</th><th>Was damit passiert</th></tr></thead><tbody><tr><td data-th="Berechtigung"><strong>Mikrofon</strong></td><td data-th="Wofür">Live-Hilfe, Umgebungs-Prüfung, Hörtraining</td><td data-th="Was damit passiert">Ton wird im Arbeitsspeicher verarbeitet; nur von Ihnen gestartete Aufnahmen werden gespeichert</td></tr><tr><td data-th="Berechtigung"><strong>Kamera</strong></td><td data-th="Wofür">Kamera-Lupe, QR-Code lesen</td><td data-th="Was damit passiert">kein Bild wird gespeichert oder gesendet</td></tr><tr><td data-th="Berechtigung"><strong>Bluetooth</strong></td><td data-th="Wofür">Verbindung zu Hörgeräten, Auracast-Suche, Partner-Coaching</td><td data-th="Was damit passiert">keine Inhalte, nur Verbindungen</td></tr><tr><td data-th="Berechtigung"><strong>Standort</strong></td><td data-th="Wofür">„Ort merken" bei der Umgebungs-Prüfung</td><td data-th="Was damit passiert">nur wenn Sie es antippen; Koordinaten gehen einmalig an Google, um einen Ortsnamen zu erhalten (§3.3); gespeichert wird nur der Name</td></tr><tr><td data-th="Berechtigung"><strong>Benachrichtigungen</strong></td><td data-th="Wofür">Erinnerungen (Tagebuch, Termine, Nachsorge)</td><td data-th="Was damit passiert">werden auf dem Gerät erzeugt; kein Push-Dienst</td></tr></tbody></table></div>
+<div class="tbl"><table><thead><tr><th>Berechtigung</th><th>Wofür</th><th>Was damit passiert</th></tr></thead><tbody><tr><td data-th="Berechtigung"><strong>Mikrofon</strong></td><td data-th="Wofür">Live-Hilfe, Untertitel, Umgebungs-Prüfung, Hörtraining</td><td data-th="Was damit passiert">Ton wird im Arbeitsspeicher verarbeitet; nur von Ihnen gestartete Aufnahmen werden gespeichert</td></tr><tr><td data-th="Berechtigung"><strong>Spracherkennung</strong> (iPhone)</td><td data-th="Wofür">Untertitel</td><td data-th="Was damit passiert">die Erkennung läuft nur auf dem Telefon (§3.5); kein Ton geht an Apple</td></tr><tr><td data-th="Berechtigung"><strong>Kamera</strong></td><td data-th="Wofür">Kamera-Lupe, QR-Code lesen</td><td data-th="Was damit passiert">kein Bild wird gespeichert oder gesendet; QR-Codes erkennt Google ML Kit auf dem Gerät (§3.4)</td></tr><tr><td data-th="Berechtigung"><strong>Bluetooth</strong></td><td data-th="Wofür">Verbindung zu Hörgeräten, Auracast-Suche, Partner-Coaching</td><td data-th="Was damit passiert">keine Inhalte, nur Verbindungen</td></tr><tr><td data-th="Berechtigung"><strong>Standort</strong></td><td data-th="Wofür">„Ort merken" bei der Umgebungs-Prüfung</td><td data-th="Was damit passiert">nur wenn Sie es antippen; Koordinaten gehen einmalig an Google (Android) bzw. Apple (iPhone), um einen Ortsnamen zu erhalten (§3.3); gespeichert wird nur der Name</td></tr><tr><td data-th="Berechtigung"><strong>Benachrichtigungen</strong></td><td data-th="Wofür">Erinnerungen (Tagebuch, Termine, Nachsorge)</td><td data-th="Was damit passiert">werden auf dem Gerät erzeugt; kein Push-Dienst</td></tr></tbody></table></div>
 <p>Sie können jede Berechtigung in den Einstellungen Ihres Telefons entziehen. Die betroffene Funktion arbeitet dann nicht mehr — alles andere schon.</p>
 <h2>5. Freischalt-Codes</h2>
 <p>Erweiterte Funktionen schalten Sie mit einem Code frei, den Sie von Ihrem Hörakustiker erhalten. Der Code wird <strong>auf unserem Server</strong> geprüft, damit er nicht beliebig vervielfältigt werden kann. Die App sendet dazu den Code und eine <strong>zufällige Kennung dieser Installation</strong> — eine Zahl, die die App beim ersten Einlösen würfelt. Sie ist keine Gerätenummer, keine Werbe-ID und lässt sich keiner Person zuordnen; wird die App gelöscht, entsteht eine neue.</p>
@@ -113,7 +93,7 @@ Telefon: 0211 13 19 48</pre>
 <h2>6. Ihre Rechte</h2>
 <p>Nach DSGVO haben Sie Anspruch auf Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch und Datenübertragbarkeit.</p>
 <p>Weil Ihre Daten ausschließlich auf Ihrem Gerät liegen, üben Sie diese Rechte unmittelbar selbst aus:</p>
-<ul><li><strong>Auskunft und Übertragbarkeit:</strong> Profil → Hörtagebuch-Backup → Exportieren. Sie erhalten alles in einer Datei.</li><li><strong>Löschung:</strong> Einträge einzeln löschen, oder die App deinstallieren — dann ist alles weg.</li><li><strong>Berichtigung:</strong> jeden Eintrag bearbeiten.</li></ul>
+<ul><li><strong>Auskunft und Übertragbarkeit:</strong> Profil → Daten und Rechtliches → Hörtagebuch-Backup → Exportieren. Sie erhalten alles in einer Datei.</li><li><strong>Löschung:</strong> Einträge einzeln löschen, oder die App deinstallieren — dann ist alles weg.</li><li><strong>Berichtigung:</strong> jeden Eintrag bearbeiten.</li></ul>
 <p>Der Export bleibt möglich, <strong>auch wenn eine Freischaltung abgelaufen ist.</strong> Es sind Ihre Daten, und Sie kommen jederzeit an sie heran.</p>
 <p>Für Ihre Gesundheitsdaten können wir diese Rechte nicht für Sie ausüben — wir haben sie nicht. Zum Eintrag Ihres Freischalt-Codes auf unserem Server (§5) können Sie Auskunft und Löschung unter der Adresse in §1 verlangen; nennen Sie dazu den Code.</p>
 <h2>7. Rechtsgrundlage</h2>
@@ -125,9 +105,20 @@ Telefon: 0211 13 19 48</pre>
 <p>Änderungen stehen hier mit neuem Datum. Wesentliche Änderungen zeigt die App beim Start an.</p>
 <h2>10. Beschwerde</h2>
 <p>Sie können sich bei einer Datenschutz-Aufsichtsbehörde beschweren. Zuständig für uns ist die Landesbeauftragte für Datenschutz und Informationsfreiheit Nordrhein-Westfalen, Kavalleriestraße 2–4, 40213 Düsseldorf, www.ldi.nrw.de.</p>
+<h2>11. Diese Website (otoveya.com)</h2>
+<p>Die Website ist eine reine Informationsseite. Es gibt <strong>kein Kontaktformular, kein Konto, keine Cookies, keine Analyse-Dienste, keine Einbettungen</strong> von Drittanbietern. Schriften und Bilder liegen auf unserem eigenen Server; beim Aufruf wird keine Verbindung zu Google oder anderen Diensten aufgebaut.</p>
+<h3>11.1 Server-Protokolle</h3>
+<p>Beim Aufruf speichert der Webserver automatisch die IP-Adresse, Zeitpunkt, aufgerufene Seite, Browser-Typ und die zuvor besuchte Seite (Referrer), wie bei jedem Webserver. Wir nutzen diese Protokolle nur, um Störungen und Angriffe zu erkennen (Art. 6 Abs. 1 lit. f DSGVO). Sie werden nach <strong>höchstens 14 Tagen</strong> gelöscht. Hosting: Hetzner Online GmbH, Industriestr. 25, 91710 Gunzenhausen, Deutschland (Rechenzentrum Nürnberg); mit dem Anbieter besteht ein Vertrag zur Auftragsverarbeitung (Art. 28 DSGVO).</p>
+<h3>11.2 Sprachwahl</h3>
+<p>Wenn Sie oben rechts zwischen Deutsch und Englisch umschalten, merkt sich Ihr Browser die Wahl in seinem lokalen Speicher (<em>localStorage</em>, Schlüssel <code>otoveya_lang</code>). Das ist kein Cookie, wird nicht an uns übertragen und ist für die gewünschte Funktion erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG). Sie löschen es über die Website-Daten Ihres Browsers.</p>
+<h3>11.3 Verlinkte Stores</h3>
+<p>Links zu Google Play oder dem Apple App Store führen zu den jeweiligen Anbietern; ab dort gelten deren Datenschutzbestimmungen.</p>
+<h3>11.4 Kontakt per E-Mail</h3>
+<p>Wenn Sie uns schreiben, zum Beispiel an info@ziem.de oder info@optikziem.de, verarbeiten wir Ihre Adresse und den Inhalt Ihrer Nachricht, um Ihre Anfrage zu beantworten (Art. 6 Abs. 1 lit. b DSGVO bei Anfragen zu einer Zusammenarbeit oder einem Vertrag, sonst lit. f). Unsere E-Mails laufen über Microsoft 365 (Microsoft Ireland Operations Ltd., Dublin, Irland) als Auftragsverarbeiter. Wir löschen die Nachricht, wenn sie erledigt ist und keine gesetzliche Aufbewahrungspflicht besteht.</p>
+
 </article></div></main>
 <footer><div class="wrap">
-<p>Diese Seite gehört zur App OtoVeya. Fragen an die Adresse unter Abschnitt 1.</p>
+<p>OtoVeya · Optik-Hörgeräte Ziem GmbH &amp; Co. KG, Düsseldorf · <a href="https://otoveya.com/datenschutz.html">Datenschutz</a> · <a href="https://otoveya.com/impressum.html">Impressum</a></p>
 </div></footer>
 </body>
 </html>
